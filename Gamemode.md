@@ -18,11 +18,11 @@ Called to draw 3D2D HUD elements.
 
 > **Note**: This is a rendering hook with a 3D rendering context. This means that the only rendering functions will work in it are [functions with a 3D rendering context](https://wiki.garrysmod.com/page/Category:3D_Rendering_Functions).
 
-# GM:DrawHealth3D2D
+# GM:DrawHealth
 
 > 📙 Client
 
-Called to draw the player's health indicator as a 3D2D HUD element.
+Called to draw the player's health indicator.
 
 > **Note**: This wont be called if the player is a spectator and isn't spectating another player.
 
