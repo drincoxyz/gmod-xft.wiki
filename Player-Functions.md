@@ -63,3 +63,13 @@ Returns the player model the player should use.
 ## Returns
 
 1. [string](https://wiki.garrysmod.com/page/Category:string) The player model.
+
+# Player:GetItem
+
+> 📚 Shared
+
+Returns the item the player is carrying.
+
+## Returns
+
+1. [Entity](https://wiki.garrysmod.com/page/Category:Entity) The item.
