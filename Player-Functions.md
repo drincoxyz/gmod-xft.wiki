@@ -1,3 +1,5 @@
+These functions can be called on Player entities.
+
 # Player:CanJoinTeam
 
 Returns true if the player can join a team.
