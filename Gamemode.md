@@ -12,6 +12,8 @@ Called to draw 3D2D HUD elements.
 
 Called to draw the player's health indicator.
 
+> **Note**: This is only called for players who aren't spectating.
+
 > **Note**: This is a rendering hook with a 2D rendering context. This means that the only rendering functions will work in it are [functions with a 2D rendering context](https://wiki.garrysmod.com/page/Category:2D_Rendering_Functions).
 
 ## Arguments
