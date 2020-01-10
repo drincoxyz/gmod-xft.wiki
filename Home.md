@@ -1,1 +1,1 @@
-Welcome to the gmod-xft wiki!
+Welcome to the Xtreme Football Throwdown wiki!
