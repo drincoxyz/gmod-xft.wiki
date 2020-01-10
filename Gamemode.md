@@ -1,3 +1,13 @@
+# GM:GetLerped3D2DHUDAng
+
+> 📙 Client
+
+Returns the lerped angle used for 3D2D HUD elements.
+
+## Returns
+
+1. [Angle](https://wiki.garrysmod.com/page/Category:Angle) The angle.
+
 # GM:EyePos3D2D
 
 > 📙 Client
