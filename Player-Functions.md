@@ -2,6 +2,8 @@ These functions can be called on [Player](https://wiki.garrysmod.com/page/Catego
 
 # Player:CanJoinTeam
 
+> 📚 Shared
+
 Returns true if the player can join a team.
 
 ## Arguments
@@ -14,6 +16,8 @@ Returns true if the player can join a team.
 
 # Player:GetTeamSlot
 
+> 📚 Shared
+
 Returns the team slot of the player's current team.
 
 ## Returns
@@ -21,6 +25,8 @@ Returns the team slot of the player's current team.
 1. [number](https://wiki.garrysmod.com/page/Category:number) The team slot.
 
 # Player:SetNextTeamSwitch
+
+> 📚 Shared
 
 Sets the next time the player can switch teams again, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
 
@@ -30,6 +36,8 @@ Sets the next time the player can switch teams again, in [CurTime](https://wiki.
 
 # Player:GetNextTeamSwitch
 
+> 📚 Shared
+
 Returns the next time the player can switch teams again, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
 
 ## Returns
@@ -38,6 +46,8 @@ Returns the next time the player can switch teams again, in [CurTime](https://wi
 
 # Player:SetPlayerModel
 
+> 📚 Shared
+
 Sets the player model the player should use.
 
 ## Arguments
@@ -45,6 +55,8 @@ Sets the player model the player should use.
 1. [string](https://wiki.garrysmod.com/page/Category:string) The player model.
 
 # Player:GetPlayerModel
+
+> 📚 Shared
 
 Returns the player model the player should use.
 
