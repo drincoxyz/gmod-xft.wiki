@@ -4,7 +4,7 @@
 
 Called to draw 3D2D HUD elements.
 
-> **Note**: This is a rendering hook with a 2D rendering context. This means that the only rendering functions will work in it are [functions with a 2D rendering context](https://wiki.garrysmod.com/page/Category:2D_Rendering_Functions).
+> **Note**: This is a rendering hook with a 3D rendering context. This means that the only rendering functions will work in it are [functions with a 3D rendering context](https://wiki.garrysmod.com/page/Category:3D_Rendering_Functions).
 
 # GM:StartRound
 
