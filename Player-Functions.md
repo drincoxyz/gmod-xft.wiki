@@ -1,4 +1,4 @@
-These functions can be called on Player entities.
+These functions can be called on [Player](https://wiki.garrysmod.com/page/Category:Player) entities.
 
 # Player:CanJoinTeam
 
