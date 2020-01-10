@@ -20,7 +20,7 @@ Sets the current state of the game.
 
 ## Arguments
 
-1. [number] The game state. Uses the [STATE](https://github.com/drincoxyz/gmod-xft/wiki/Enumerations#state) enumerations.
+1. [number](https://wiki.garrysmod.com/page/Category:number) The game state. Uses the [STATE](https://github.com/drincoxyz/gmod-xft/wiki/Enumerations#state) enumerations.
 
 # GM:GetState
 
@@ -30,7 +30,7 @@ Returns the current state of the game.
 
 ## Returns
 
-1. [number] The game state. Uses the [STATE](https://github.com/drincoxyz/gmod-xft/wiki/Enumerations#state) enumerations.
+1. [number](https://wiki.garrysmod.com/page/Category:number) The game state. Uses the [STATE](https://github.com/drincoxyz/gmod-xft/wiki/Enumerations#state) enumerations.
 
 # GM:SetTeam
 
