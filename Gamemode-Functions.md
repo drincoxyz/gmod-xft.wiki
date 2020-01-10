@@ -1,3 +1,13 @@
+# GM:GetState
+
+> 📚 Shared
+
+Returns the current state of the game.
+
+## Returns
+
+1. [number] The game state. Uses [](STATE_) enumerations.
+
 # GM:SetTeam
 
 > 📚 Shared
