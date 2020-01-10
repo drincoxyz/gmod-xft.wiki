@@ -1,3 +1,13 @@
+# GM:EyePos3D2D
+
+> 📙 Client
+
+Returns the position used for drawing 3D2D HUD elements.
+
+## Returns
+
+1. [Vector](https://wiki.garrysmod.com/page/Category:Vector) The position.
+
 # GM:EyeAngles3D2D
 
 > 📙 Client
