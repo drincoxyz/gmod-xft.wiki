@@ -2,6 +2,8 @@ Enumerations are predefined global variables that never change.
 
 # STATE
 
+These define the current state of the game.
+
 | Name             | Decimal | Description                    |
 |------------------|---------|--------------------------------|
 | STATE_PRE_MATCH  | 0       | Before the match has begun.    |
