@@ -1,20 +1,32 @@
+# GM:EyeAngles3D2D
+
+> 📙 Client
+
+Returns the angle used for drawing 3D2D HUD elements.
+
+## Returns
+
+1. [Angle](https://wiki.garrysmod.com/page/Category:Angle) The angle.
+
 # GM:DrawHUD3D2D
 
 > 📙 Client
 
 Called to draw 3D2D HUD elements.
 
+> **Note**: This is called during [GM:PostDrawTranslucentRenderables](https://wiki.garrysmod.com/page/GM/PostDrawTranslucentRenderables).
+
 > **Note**: This is a rendering hook with a 3D rendering context. This means that the only rendering functions will work in it are [functions with a 3D rendering context](https://wiki.garrysmod.com/page/Category:3D_Rendering_Functions).
 
-# GM:DrawHealth
+# GM:DrawHealth3D2D
 
 > 📙 Client
 
-Called to draw the player's health indicator.
+Called to draw the player's health indicator as a 3D2D HUD element.
 
-> **Note**: This is only called for players who aren't spectating.
+> **Note**: This wont be called if the player is a spectator and isn't spectating another player.
 
-> **Note**: This is a rendering hook with a 2D rendering context. This means that the only rendering functions will work in it are [functions with a 2D rendering context](https://wiki.garrysmod.com/page/Category:2D_Rendering_Functions).
+> **Note**: This is a rendering hook with a 3D rendering context. This means that the only rendering functions will work in it are [functions with a 3D rendering context](https://wiki.garrysmod.com/page/Category:3D_Rendering_Functions).
 
 ## Arguments
 
