@@ -64,6 +64,16 @@ Returns the player model the player should use.
 
 1. [string](https://wiki.garrysmod.com/page/Category:string) The player model.
 
+# Player:SetItem
+
+> 📚 Shared
+
+Sets the item the player is carrying.
+
+## Returns
+
+1. [Entity](https://wiki.garrysmod.com/page/Category:Entity) The item.
+
 # Player:GetItem
 
 > 📚 Shared
