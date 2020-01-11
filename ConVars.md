@@ -6,7 +6,6 @@ This is a list of every available ConVar for Xtreme Football Throwdown.
 |-----------------------------------|---------|-----------------------------------------------------|
 | xft_camera_dist                   | 100     | Distance between the camera and the player.         |
 | xft_camera_hull                   | 8       | Collision boundary of the camera.                   |
-| xft_camera_smooth                 | 1       | Smooths out camera movement and rotation.           |
 | xft_team_1                        | 1       | Team ID assigned to team slot 1. 0 = None           |
 | xft_team_2                        | 2       | Team ID assigned to team slot 2. 0 = None           |
 | xft_team_3                        | 0       | Team ID assigned to team slot 3. 0 = None           |
