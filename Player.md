@@ -107,3 +107,43 @@ Returns the item the player is carrying.
 ## Returns
 
 1. [Entity](https://wiki.garrysmod.com/page/Category:Entity) The item.
+
+# Player:SetLastItemPickup
+
+> 📚 Shared
+
+Sets the last time the player picked up an item.
+
+## Arguments
+
+1. [number](https://wiki.garrysmod.com/page/Category:number) The last time the player picked up an item, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
+
+# Player:GetLastItemPickup
+
+> 📚 Shared
+
+Returns the last time the player picked up an item, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
+
+## Returns
+
+1. [number](https://wiki.garrysmod.com/page/Category:number) The last time the player picked up an item.
+
+# Player:SetLastItemDrop
+
+> 📚 Shared
+
+Sets the last time the player dropped an item.
+
+## Arguments
+
+1. [number](https://wiki.garrysmod.com/page/Category:number) The last time the player dropped an item, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
+
+# Player:GetLastItemDrop
+
+> 📚 Shared
+
+Returns the last time the player dropped an item, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
+
+## Returns
+
+1. [number](https://wiki.garrysmod.com/page/Category:number) The last time the player dropped an item.
