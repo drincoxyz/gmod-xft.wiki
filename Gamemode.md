@@ -80,6 +80,16 @@ Returns the default player model.
 
 1. [string](https://wiki.garrysmod.com/page/Category:string) The model.
 
+# GM:GetClock
+
+> 📚 Shared
+
+Returns the remaining time left in the match.
+
+## Returns
+
+1. [number](https://wiki.garrysmod.com/page/Category:number) Remaining time.
+
 # GM:SetState
 
 > 📚 Shared
