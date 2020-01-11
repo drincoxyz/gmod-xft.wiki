@@ -1,5 +1,29 @@
 These functions can be called on [Player](https://wiki.garrysmod.com/page/Category:Player) entities.
 
+# Player:PickupItem
+
+> 📘 Server
+
+Attempts to make the player pick up an item.
+
+## Arguments
+
+1. [Entity](https://wiki.garrysmod.com/page/Category:Entity) The item.
+
+## Returns
+
+1. [boolean](https://wiki.garrysmod.com/page/Category:boolean) The player successfully picked up the item. Can be false if the player is already carrying an item, or if the item is already being carried by another player.
+
+# Player:DropItem
+
+> 📘 Server
+
+Attempts to make the player drop their current item.
+
+## Returns
+
+1. [boolean](https://wiki.garrysmod.com/page/Category:boolean) The player successfully dropped their item. Can be false if the player isn't carrying an item.
+
 # Player:CanJoinTeam
 
 > 📚 Shared
