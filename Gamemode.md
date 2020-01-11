@@ -60,6 +60,26 @@ Called to draw the player's health indicator.
 
 Starts a new round.
 
+# GM:SetDefaultPlayerModel
+
+> 📘 Server
+
+Sets the default player model.
+
+## Arguments
+
+1. [string](https://wiki.garrysmod.com/page/Category:string) The model.
+
+# GM:GetDefaultPlayerModel
+
+> 📘 Server
+
+Returns the default player model.
+
+## Returns
+
+1. [string](https://wiki.garrysmod.com/page/Category:string) The model.
+
 # GM:SetState
 
 > 📚 Shared
