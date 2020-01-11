@@ -23,3 +23,14 @@ These define the ID of each team.
 | TEAM_BLUE     | 2       | Blue Bulls.      |
 | TEAM_GREEN    | 3       | Green Gators.    |
 | TEAM_YELLOW   | 4       | Yellow Yaks.     |
+
+# TEAM_DENY
+
+These define reasons for denying a player's request to join a team.
+
+| Name               | Decimal | Description                              |
+|--------------------|---------|------------------------------------------|
+| TEAM_DENY_INVALID  | 0       | Team doesn't exist.                      |
+| TEAM_DENY_COOLDOWN | 1       | Player is still on team switch cooldown. |
+| TEAM_DENY_ALREADY  | 2       | Player is already on the team.           |
+| TEAM_DENY_INACTIVE | 3       | The team isn't assigned to a team slot.  |
