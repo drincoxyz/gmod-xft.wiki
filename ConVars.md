@@ -11,7 +11,7 @@ This is a list of every available ConVar for Xtreme Football Throwdown.
 | xft_team_3                        | 0       | Team ID assigned to team slot 3. 0 = None                       |
 | xft_team_4                        | 0       | Team ID assigned to team slot 4. 0 = None                       |
 | xft_team_switch_cooldown_normal   | 30      | Cooldown time when switching from spectator, in seconds.        |
-| xft_team_switch_cooldown_betrayal | 30      | Cooldown time when switching from an opposing team, in seconds. |
+| xft_team_switch_cooldown_betrayal | 60      | Cooldown time when switching from an opposing team, in seconds. |
 
 # Client
 
