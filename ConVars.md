@@ -1,4 +1,4 @@
-This is a list of every available ConVar for Xtreme Football Throwdown.
+This is a list of every console variable for Xtreme Football Throwdown.
 
 # Server
 
