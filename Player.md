@@ -112,11 +112,11 @@ Returns the item the player is carrying.
 
 > 📚 Shared
 
-Sets the last time the player picked up an item.
+Sets the last time the player picked up an item, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
 
 ## Arguments
 
-1. [number](https://wiki.garrysmod.com/page/Category:number) The last time the player picked up an item, in [CurTime](https://wiki.garrysmod.com/page/Global/CurTime) format.
+1. [number](https://wiki.garrysmod.com/page/Category:number) The last time the player picked up an item.
 
 # Player:GetLastItemPickup
 
